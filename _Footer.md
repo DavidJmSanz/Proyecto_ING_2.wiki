@@ -3,7 +3,7 @@
 
 | Integrantes| Correo | Rol |
 |------|-----|----|
-| Julian David |jmoghollons@ucentral.edu.co | Desarrollador |
-| Saray Cardenas| - | Desarrollador |
+| Julian Mogollon |jmoghollons@ucentral.edu.co | Desarrollador |
+| Saray Cardenas | ecardenasg3@ucentral.edu.co | Desarrollador |
 | Vinni |vinni9@gmail.com | Asesor |
 
