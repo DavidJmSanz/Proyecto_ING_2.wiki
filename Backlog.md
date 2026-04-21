@@ -11,7 +11,7 @@ Código | Historia de Usuario | PU | Prioridad | PHU | Sprint 1 | Sprint 2 | Res
 HU001 | Registrar usuario | s |  Alta | M | X|   | @JulianMogollon
 HU002 | Iniciar sesión | s |  Alta | M | X |   | @SarayCardenas
 HU003 | Gestionar perfil de viajero | m |  Alta | L | X |   | @JulianMogollon
-HU004 | Buscar vuelos  | l | XAlta | XL | X |   | @SarayCardenas
+HU004 | Buscar vuelos  | l | Alta | XL | X |   | @SarayCardenas
 HU007 | Validar requisitos de viaje | m |  Alta | L |   | X | @JulianMogollon
 HU005 | Visualizar detalle de itinerario | s | Media | M |   | X | @JulianMogollon
 HU006 | Generar planes de viaje | m |  Media | L |   | X | @SarayCardenas
